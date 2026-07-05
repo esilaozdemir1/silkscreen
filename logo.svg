@@ -1,0 +1,26 @@
+<svg width="200" height="200" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="200" height="200" rx="24" fill="#0a0f0d"/>
+
+  <!-- chip package -->
+  <rect x="40" y="40" width="120" height="120" rx="12" stroke="#c9974d" stroke-width="6"/>
+  <circle cx="55" cy="55" r="5" fill="#c9974d"/>
+
+  <!-- pins -->
+  <line x1="0" y1="68" x2="40" y2="68" stroke="#c9974d" stroke-width="6"/>
+  <line x1="0" y1="100" x2="40" y2="100" stroke="#c9974d" stroke-width="6"/>
+  <line x1="0" y1="132" x2="40" y2="132" stroke="#c9974d" stroke-width="6"/>
+  <line x1="160" y1="68" x2="200" y2="68" stroke="#c9974d" stroke-width="6"/>
+  <line x1="160" y1="100" x2="200" y2="100" stroke="#c9974d" stroke-width="6"/>
+  <line x1="160" y1="132" x2="200" y2="132" stroke="#c9974d" stroke-width="6"/>
+
+  <!-- checklist: quick-choice documentation prompts -->
+  <rect x="68" y="66" width="16" height="16" rx="3" stroke="#3ddc97" stroke-width="5"/>
+  <path d="M71 74 L76 79 L82 70" stroke="#3ddc97" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <line x1="94" y1="74" x2="132" y2="74" stroke="#3ddc97" stroke-width="5" stroke-linecap="round"/>
+
+  <rect x="68" y="92" width="16" height="16" rx="3" stroke="#3ddc97" stroke-width="5"/>
+  <line x1="94" y1="100" x2="128" y2="100" stroke="#3ddc97" stroke-width="5" stroke-linecap="round"/>
+
+  <rect x="68" y="118" width="16" height="16" rx="3" stroke="#3ddc97" stroke-width="5"/>
+  <line x1="94" y1="126" x2="120" y2="126" stroke="#3ddc97" stroke-width="5" stroke-linecap="round"/>
+</svg>
